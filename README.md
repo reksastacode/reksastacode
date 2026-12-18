@@ -1,8 +1,8 @@
 <h1 align="center">Hi! I'm reksasta : )</h1>
 
 <p align="center">
-  I have interest in Computer Hardware, i built IoT & Network Projects, sometimes i contributing in some open source project .<br/>
-  <sub>Indonesia · Information Technology · Yogyakarta State University · IoT</sub>
+  I'm focusing on Hardware, i built IoT & Network Projects, sometimes i contributing in some open source project .<br/>
+  <sub>Indonesia · Information Technology · Yogyakarta State University · IoT · Robotics</sub>
 </p>
 
 <div align="center"> 
